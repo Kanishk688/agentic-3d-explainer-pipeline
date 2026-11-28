@@ -22,7 +22,7 @@ Stills from finished videos. Every scene is assembled, lit, animated and rendere
 
 <table>
   <tr>
-    <td width="33%" valign="top"><img src="assets/gallery/01-s400.jpg" width="100%" alt="Air-defence system at golden hour"><br><b>Air-defence system at golden hour</b><br><sub>scene, camera and golden-hour light set up in code</sub></td>
+    <td width="33%" valign="top"><img src="assets/gallery/01-delhi.jpg" width="100%" alt="Smell nerves inside the nose"><br><b>Inside the nose</b><br><sub>smell nerves: the route fine smog particles take toward the brain</sub></td>
     <td width="33%" valign="top"><img src="assets/gallery/02-s400.jpg" width="100%" alt="Aircraft going down"><br><b>Aircraft going down</b><br><sub>fire trail and smoke simulation</sub></td>
     <td width="33%" valign="top"><img src="assets/gallery/03-brahmos.jpg" width="100%" alt="Sea-skimming missile"><br><b>Sea-skimming missile</b><br><sub>animated ocean surface + live countdown HUD</sub></td>
   </tr>
