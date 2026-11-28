@@ -1,15 +1,34 @@
+<div align="center">
+
 # Agentic 3D Explainer Pipeline
 
-**I make 3D science and tech explainer videos by directing an AI coding agent that builds every scene as code.
-This is not text-to-video.**
+### Cinematic 3D videos, directed by me, built in code by an AI agent.
 
-<p align="center">
-  <img src="assets/hero.webp" width="100%" alt="Three finished reels playing side by side: S-400 shooting down an Erieye aircraft, BrahMos striking a destroyer, Agni-5 flying over a 3D map of Asia">
-</p>
+Every scene is geometry, light, camera and animation written as code, then rendered.
+**This is not text-to-video.**
 
-<p align="center">
-  <b>Live work:</b> <a href="https://www.instagram.com/unseen.3d/">instagram.com/unseen.3d</a>
-</p>
+![Claude Code](https://img.shields.io/badge/Claude_Code-AI_agent-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-Real--time_3D-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-Python_scripted-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
+![HyperFrames](https://img.shields.io/badge/HyperFrames-HTML_→_video-7C3AED?style=for-the-badge)
+![ElevenLabs](https://img.shields.io/badge/ElevenLabs-Voice_&_music-111111?style=for-the-badge)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-Encode_&_mix-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
+
+<img src="assets/hero.webp" width="100%" alt="Three finished reels playing side by side: S-400 shooting down an Erieye aircraft, BrahMos striking a destroyer, Agni-5 flying over a 3D map of Asia">
+
+<b>Watch them with sound:</b> <a href="https://www.instagram.com/unseen.3d/">@unseen.3d</a> · <a href="https://kannisshk.pages.dev/#videos">kannisshk.pages.dev</a>
+
+</div>
+
+## What this repo shows
+
+| Skill | Where to look |
+|---|---|
+| **Directing an AI agent end to end**: from topic to finished, mixed video | [The approach](#the-approach) |
+| **3D in code**: scenes, materials, lighting, camera paths, explosions, ocean, terrain | [Selected work](#selected-work) |
+| **Audio-driven motion**: every visual timed to the spoken word from word-level timestamps | [Say = Show](#say--show-visuals-locked-to-the-voice) |
+| **Production system design**: stage gates, phone QA, a rulebook that grows with every release | [Pipeline](#the-approach) · [Rulebook](#the-rulebook-lessons-that-became-rules) |
+| **Choosing the right tool**: why rendered 3D beats text-to-video for accurate explainers | [The problem](#the-problem) |
 
 > This repository documents the **method**: how the pipeline works, why it is built this way, and the rules that keep quality consistent.
 > The production code, prompts and agent instructions are private.
@@ -170,4 +189,13 @@ Every release is reviewed. Whenever something fails, the fix becomes a written r
 
 ---
 
-**Contact:** Kanishk Verma · Portfolio: [kannisshk.pages.dev](https://kannisshk.pages.dev) · Live work: [instagram.com/unseen.3d](https://www.instagram.com/unseen.3d/)
+## More of my work
+
+| | |
+|---|---|
+| 🎬 **[Agentic 3D Explainer Pipeline](https://github.com/Kanishk688/agentic-3d-explainer-pipeline)** | Cinematic 3D defence and science videos, every scene built in code by an AI agent |
+| 🎨 **[GenAI Illustration Pipeline](https://github.com/Kanishk688/genai-illustration-pipeline)** | Manuscript → print-ready textbook art, 1,500+ illustrations shipped |
+| 🌐 **[Portfolio website](https://github.com/Kanishk688/portfolio_website)** | The live site: [kannisshk.pages.dev](https://kannisshk.pages.dev) |
+| 🧩 **[Pipeline Builder](https://github.com/Kanishk688/react-flow-pipeline-builder)** | Node-based workflow editor with graph validation, React + FastAPI |
+
+<sub><b>Kanishk Kumar Verma</b> · Creative technologist · I build the systems behind generative media · <a href="https://kannisshk.pages.dev">kannisshk.pages.dev</a> · <a href="https://www.linkedin.com/in/kanishk-verma-b0929021b/">LinkedIn</a></sub>
